@@ -1,0 +1,6 @@
+@Salon.API_HostAddress = http://localhost:5079
+
+GET {{Salon.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
